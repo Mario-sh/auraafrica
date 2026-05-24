@@ -1,0 +1,6 @@
+{
+  "name": "AURA Models Africa",
+  "description": "A premium editorial modeling agency representing top African talents on the global stage, inspired by Ford Models.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

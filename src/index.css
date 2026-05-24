@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=JetBrains+Mono:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --color-accent-gold: #ffffff;
+  --color-accent-light-gold: #737373;
+  --color-charcoal-black: #171717;
+  --color-studio-dark: #09090b;
+}
+
+/* Base custom styles to represent a premium physical editorial look */
+body {
+  background-color: #09090b;
+  color: #f5f5f5;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom modern scrollbars */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #09090b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #262626;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ffffff;
+}
+
+/* Simple animation utility classes */
+.hover-gold-text {
+  transition: color 0.3s ease;
+}
+.hover-gold-text:hover {
+  color: #ffffff;
+}
+
+.premium-border {
+  border-color: rgba(255, 255, 255, 0.1);
+}
